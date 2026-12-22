@@ -1,8 +1,7 @@
-# Flight Data Explorer
+# Wind Tunnel Aerodynamic Data Analysis Mini App
 
 A small interactive web app for exploring aerodynamic data from flight-physics simulations and wind tunnel data. Select one or more runs and a coefficient (CL, CM (not yet calculated) or CD) and compare them against angle of attack.
 
-![Screenshot](screenshot.png)
 
 ## Why I built it
 
@@ -36,7 +35,7 @@ The data came from wind tunnel tests of a clean configuration of wrist-sweep mor
 
 ```bash
 pip install -r requirements.txt
-python app.py
+python WindTunnelDataApp.py
 ```
 
 Then open http://127.0.0.1:8050.
